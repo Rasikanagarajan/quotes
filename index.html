@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Random Quote</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(to right, #8e44ad, #2ecc71);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .container {
+      background: #f0f0f3;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 10px 10px 20px black, -10px -10px 20px black;
+      text-align: center;
+      width: 400px;
+    }
+
+    #quote {
+      font-size: 22px;
+      color: #333;
+      margin-bottom: 30px;
+      padding: 20px;
+      background: lavender;
+      border-radius: 15px;
+      box-shadow: inset 4px 4px 8px #d1d1d1, inset -4px -4px 8px #ffffff;
+    }
+
+    button {
+      padding: 12px 25px;
+      font-size: 16px;
+      background: #e0e5ec;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      box-shadow: 6px 6px 12px black, -6px -6px 12px black;
+      transition: all 0.2s ease;
+    }
+
+    button:hover {
+      box-shadow: inset 4px 4px 8px #bebebe, inset -4px -4px 8px #ffffff;
+      transform: scale(0.98);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1 id="quote">Click the button to see a quote!</h1>
+    <button onclick="showQuote()">Show Quote</button>
+  </div>
+
+  <script>
+    const quotes = [
+      "Be yourself; everyone else is already taken.",
+      "Stay hungry, stay foolish.",
+      "Success is not final, failure is not fatal.",
+      "Believe you can and you're halfway there.",
+      "Dream big and dare to fail.",
+      "Act as if what you do makes a difference. It does."
+    ];
+
+    function showQuote() {
+      const randomIndex = Math.floor(Math.random() * quotes.length);
+      document.getElementById('quote').textContent = quotes[randomIndex];
+    }
+  </script>
+
+</body>
+</html>
